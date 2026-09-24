@@ -34,13 +34,13 @@ REST APIs · MVC · TDD · OOP · Design Patterns · JUnit · Mockito · AI Driv
 
 ### 🚀 Featured Projects
 
-**[Livi Home Care Onboarding Platform](#)** — *React, Tailwind CSS, Supabase*
+**[Livi Home Care Onboarding Platform](https://github.com/mfandohan05/livihomecare-onboarding)** — *React, Tailwind CSS, Supabase*
 Maintain and debug a production caregiver onboarding platform, resolving issues across multi-step forms, document uploads, and admin workflows.
 
-**[Dungeon Crawler](#)** — *Java, JavaFX, CSS*
+**[Dungeon Crawler](https://github.com/tarasb-source/dungeon-crawler-project)** — *Java, JavaFX, CSS*
 A top-down 2D dungeon crawler with player movement, enemy interactions, scoring, and scene transitions, built using MVC architecture and OOP principles.
 
-**[DonateNOW](#)** — *HTML, JavaScript, CSS*
+**[DonateNOW](https://github.com/tarasb-source/DonateNOW)** — *HTML, JavaScript, CSS*
 A responsive web app raising awareness about the war in Ukraine, featuring a donation system prototype and a filter-search tool for volunteering opportunities.
 
 ---
