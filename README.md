@@ -1,4 +1,4 @@
-# Hi, I'm Taras Brytskyy 👋
+# Hi there, I'm Taras 👋
 
 B.S. Computer Science & Mathematics (Minor in Astronomy) @ UNC Chapel Hill - Class of 2028
 
